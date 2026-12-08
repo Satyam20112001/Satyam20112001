@@ -1,7 +1,7 @@
 <p align="center"><img src="assets/banner.jpg" alt="Satyam Singh - I build the systems businesses run on" width="100%"></p>
 
 <h1 align="center">Hi, I'm Satyam Singh 👋</h1>
-<p align="center"><b>Automation & MIS developer · Business systems on Google Workspace · Practical AI for operations</b></p>
+<p align="center"><b>Data Analytics & Business Intelligence · Enterprise Application Development (React / TypeScript · Node · PostgreSQL/Supabase) · HRMS & ERP Automation · Practical AI for operations</b></p>
 <p align="center">
   <a href="https://www.linkedin.com/in/satyam-singh-508210213/"><img src="https://img.shields.io/badge/LinkedIn-Satyam%20Singh-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:Satyam.singh152958@gmail.com"><img src="https://img.shields.io/badge/E--mail-Satyam.singh152958%40gmail.com-D14836?logo=gmail&logoColor=white" alt="E-mail"></a>
@@ -20,6 +20,17 @@
 - **AI that reads documents** – supplier bills, transport LRs and weighbridge slips read by AI (Gemini in the cloud, Ollama on an office laptop as a backup), checked against rates, and learning from every correction.
 - **Automation everywhere** – WhatsApp and mail bridges, scheduled jobs, daily summaries, alerts when something is late, and housekeeping that keeps every Google file within its limits.
 
+
+### 🚀 Flagship — KLJ Paraflex Enterprise Management System
+
+A single React + TypeScript web application unifying **Unit‑2 plant operations, HRMS, Working Portal & CRM, GSC, LMS and executive MDO analytics** for KLJ Paraflex India Ltd.
+
+- **Stack:** React 18 + TypeScript + Vite + Tailwind (frontend) · Node.js + Express (one long‑running API) · Drizzle ORM · PostgreSQL on Supabase (66 tables, row‑level security) · Google Sheets/Gmail, WhatsApp, BUSY & WMS integrations.
+- **Architecture:** one Express process serves the built frontend and ~300 `/api/*` routes; Supabase is the single source of truth, with Google Sheets as a source‑only sync layer so dashboards load from indexed Postgres, not live sheets.
+- **Highlights:** role‑based access (Super Admin / Director / Admin / Dept‑Head / Employee), geofenced attendance, MDO Enterprise Insights & Wallet Share with cascading drill‑downs, QR leave/complaint portals, and AI document reading for bills & LRs.
+- 🔗 **Live:** [klj-paraflex-combined-app.vercel.app](https://klj-paraflex-combined-app.vercel.app) *(private — staff login required)*
+
+*The ERP/HRMS code is private; a sample‑data showcase is linked below.*
 
 ### 🖼️ A look at the work (sample data)
 
@@ -52,6 +63,12 @@
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?logo=tailwindcss&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white)
+![Drizzle ORM](https://img.shields.io/badge/Drizzle%20ORM-C5F74F?logo=drizzle&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
